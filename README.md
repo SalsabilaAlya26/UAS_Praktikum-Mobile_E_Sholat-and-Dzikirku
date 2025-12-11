@@ -1,6 +1,6 @@
-# 📱 Muslim Assistant – Aplikasi Flutter UAS Mobile Programming  
+# 📱SHOLAT and DZIKIRKU (Reminder Sholat, Tasbih Digital, dan Doa Harian) – Aplikasi Flutter UAS Mobile Programming  
 
-Aplikasi **Muslim Assistant** adalah aplikasi mobile berbasis Flutter yang menyediakan fitur-fitur ibadah harian seperti jadwal salat real-time, doa harian, Al-Qur’an digital, tasbih, tracker ibadah, serta laporan aktivitas.  
+Aplikasi **SHOLAT and DZIKIRKU (Reminder Sholat, Tasbih Digital, dan Doa Harian)** adalah aplikasi mobile berbasis Flutter yang menyediakan fitur-fitur ibadah harian seperti jadwal salat real-time, doa harian, Al-Qur’an digital, tasbih, tracker ibadah, serta laporan aktivitas.  
 Aplikasi ini terhubung dengan beberapa **RESTful API publik** serta Firebase untuk autentikasi dan penyimpanan data real-time.
 
 ---
